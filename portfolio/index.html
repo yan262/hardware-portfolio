@@ -1,0 +1,87 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>颜涛 · 嵌入式硬件作品集</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:68px}body{margin:0;color:#101e36;font:16px/1.7 "Microsoft YaHei","PingFang SC",sans-serif;--blue:#145bed;--line:#dce4ef}a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit}button{border:none;background:none;padding:0}img{display:block;max-width:100%}main,header>div,.hero>div,footer>div{width:min(1160px,88%);margin:auto}header{position:sticky;top:0;z-index:4;background:#fffffff5;border-bottom:1px solid var(--line)}header>div,nav,.logo,.row,.btn,.controls,footer>div{display:flex;align-items:center;justify-content:space-between}header>div{height:72px}.logo{font:bold 21px Arial;gap:11px}.logo svg{width:37px;height:37px}nav{gap:42px;font-size:15px}nav a:hover,nav .active,.blue{color:var(--blue)}.btn{display:inline-flex;gap:15px;font-size:15px;font-weight:600;padding:11px 21px;border-radius:9px;background:var(--blue);color:white;transition:.2s}.btn:hover{transform:translateY(-2px);box-shadow:0 7px 15px #1947ad26}header .btn{padding:8px 17px;font-size:14px;gap:9px}.outline{background:white;color:#172d50;border:1px solid #c9d5e6;margin-left:12px}svg{width:20px;height:20px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hero{background:linear-gradient(105deg,#f8fbff 13%,transparent 72%),radial-gradient(#b9cbea 0.75px,transparent 1px) 0 0/19px 19px,#edf4ff;border-bottom:1px solid var(--line);overflow:hidden}.hero>div{display:grid;grid-template-columns:46% 54%;align-items:center;min-height:clamp(508px,41vw,600px);padding:48px 0}.status{font-size:14px;color:#36516a;display:flex;align-items:center;gap:11px}.status:before{content:'';background:#14ae79;width:9px;height:9px;border-radius:100%;box-shadow:0 0 0 5px #15b58418;margin-left:4px}h1{font-size:clamp(42px,4.3vw,65px);line-height:1.23;margin:19px 0 21px;letter-spacing:-.04em}h1 small{font:500 .49em Arial;color:#657795;letter-spacing:0}p{color:#52647d;margin:8px 0 0}.intro{line-height:1.95;margin:0 0 30px;max-width:445px;text-wrap:pretty}.viewer{min-width:0}.stage{width:100%;height:clamp(320px,28vw,408px);display:grid;place-items:center;cursor:zoom-in;position:relative}.stage img{width:97%;height:90%;position:absolute;object-fit:contain;transform:rotate(-9deg);filter:drop-shadow(-2px 5px 0 #063573) drop-shadow(0 21px 15px #163b7340);transition:transform .35s}.stage:hover img{transform:rotate(-6deg) scale(1.035)}.controls{justify-content:center;gap:16px;margin-top:24px;font-size:14px}.controls button,dialog button,.expand{border:1px solid #cbd9ec;background:#ffffffcb;border-radius:50%;width:38px;height:38px;display:grid;place-items:center}.controls button:hover,dialog button:hover,.card:hover .expand{color:white;background:var(--blue)}.mono,b.num{font:600 13px Consolas,monospace;letter-spacing:.08em;color:var(--blue)}.controls span{min-width:201px;text-align:center}.num{margin-right:12px}
+section{padding:62px 0;border-bottom:1px solid var(--line)}h2{font-size:32px;margin:0 0 27px;line-height:1.4}h2 small{font:600 13px Consolas,monospace;letter-spacing:.12em;color:var(--blue);margin-left:18px;vertical-align:middle}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}.shot{position:relative;display:grid;place-items:center;background:linear-gradient(145deg,#f4f8fd,#e7effa);height:246px;width:100%;cursor:zoom-in;overflow:hidden}.shot img{position:absolute;width:85%;height:77%;object-fit:contain;filter:drop-shadow(0 9px 6px #0c28502e);transition:.3s}.shot:hover img{transform:scale(1.07)}.expand{position:absolute;right:13px;top:13px;width:32px;height:32px}.expand svg{width:17px}.copy{padding:22px;flex:1}.copy p,.bio p{font-size:15px}.copy h3{margin:6px 0;font-size:21px}.more{padding:0 22px 22px;text-align:left;color:var(--blue);font-size:14px;font-weight:bold}.detail,.bio{margin-top:22px;background:#f4f8fe;padding:26px 30px;border-radius:14px}.detail h3,.bio h3{margin:0}.filters{display:flex;gap:18px;font-size:14px;color:#55667c;margin-bottom:24px}.filters [aria-pressed=true]{color:var(--blue);font-weight:bold;border-bottom:2px solid}.certs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.award{display:flex;align-items:center;text-align:left;padding:16px;gap:19px;border:1px solid var(--line);border-radius:12px}.award:hover{border-color:var(--blue)}.award img{width:75px;height:88px;object-fit:contain}.award strong{display:block;color:var(--blue)}.award small{display:block;color:#62748c}.award svg{flex:none;margin-left:auto}.bio{margin:0 0 15px}.bio time{float:right;color:#49617e;font:14px monospace}footer{background:#102443;color:white}footer>div{padding:42px 0;gap:12px;flex-wrap:wrap}footer a:hover{text-decoration:underline}dialog{border:none;border-radius:16px;width:min(1100px,97vw);padding:14px;background:#f2f6fc;color:inherit}dialog::backdrop{background:#07142bd9}dialog .row{gap:6px}dialog strong{margin-right:auto;font-size:15px}dialog button{flex:none}.canvas{height:70dvh;overflow:auto;margin:12px 0;display:flex}.canvas img{margin:auto;max-height:100%;object-fit:contain;cursor:zoom-in}.zoom img{max-height:none;max-width:none;width:max(145%,1100px);cursor:zoom-out}dialog p{font-size:14px}.lock{overflow:hidden}
+@media(max-width:900px){.hero>div{grid-template-columns:1fr 1fr}.intro{font-size:15px}.grid{gap:10px}.copy{padding:14px}.shot{height:195px}.certs{grid-template-columns:1fr}nav{gap:20px}.copy h3{font-size:18px}}
+@media(max-width:730px){header>div{height:58px}.logo{font-size:17px;gap:5px}.logo svg{width:29px}nav{font-size:13px;gap:14px}nav a:first-child,header .btn svg,.logo span{display:none}header .btn{font-size:12px;padding:6px 9px}.hero>div{display:block;padding:38px 0 23px}.stage{height:64vw;max-height:330px}.viewer{margin-top:24px}.controls{margin-top:11px;gap:7px}.grid{grid-template-columns:1fr;gap:20px}.shot{height:236px}.copy{padding:20px}.detail,.bio{padding:18px}.bio time{float:none;display:block;margin-bottom:10px}.award{padding:10px;gap:11px;font-size:14px}.award img{width:55px}section{padding:38px 0}h2{font-size:26px}h2 small{font-size:11px;margin-left:10px}.row{flex-wrap:wrap}.filters{gap:21px}.canvas{height:60dvh}dialog strong{width:100%}h1{font-size:clamp(34px,10vw,50px)}.btn{padding:10px 14px;gap:7px}.intro{margin-bottom:20px}}
+
+.race{grid-column:1/-1;background:#f2f6fc;padding:24px;border-radius:16px;display:grid;grid-template-columns:3fr 1fr;gap:16px 22px;scroll-margin-top:15px}
+.race h3{margin:0;font-size:21px}.race .row{grid-column:1/-1;flex-wrap:wrap;gap:12px}
+.race video{display:block;width:100%;aspect-ratio:20/9;background:#0c1422;border-radius:10px}
+.switch{display:flex;gap:6px}.switch button{border:1px solid #cbd9ec;border-radius:7px;padding:6px 14px;background:white;font-size:14px}
+.switch [aria-pressed=true]{background:var(--blue);color:white;border-color:var(--blue)}
+.real{position:relative;border-radius:10px;overflow:hidden;cursor:zoom-in}.real img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.real span{position:absolute;bottom:0;left:0;background:#0c1c35b5;color:white;padding:6px 14px;font-size:14px;border-radius:0 8px 0 0}
+.watch{margin:0 0 16px 22px;color:var(--blue);font-weight:bold;font-size:14px}
+@media(max-width:730px){.race{grid-row:3;display:block;padding:14px}.race video{margin:12px 0}.real{width:100%;aspect-ratio:1/1.14}.real img{object-fit:contain;background:#e2e9f2}.switch{width:100%}.switch button{flex:1;padding:6px 1px}.race h3{font-size:18px}.grid{grid-template-columns:minmax(0,1fr)}}
+
+.cinema{position:relative;min-width:0;align-self:center}
+.cinema video{margin:0}
+.start{position:absolute;inset:0;width:100%;height:100%;border-radius:10px;overflow:hidden;display:grid;place-items:center;background:#102443}
+.start img{position:absolute;width:100%;height:100%;object-fit:cover;opacity:.77}
+.start span{position:relative;font-size:15px;color:white;padding:10px 20px;background:#081b39dc;border-radius:30px}
+.start:hover span{background:var(--blue)}
+.start[hidden]{display:none}
+@media(max-width:730px){.cinema{margin:12px 0}}
+</style>
+<header><div><a class=logo href="#home"><svg viewBox="0 0 40 40" style="color:#145bed;stroke-width:2.6"><path d="M11 3v34m9-34v34m9-34v34M3 11h34M3 20h34M3 29h34"/><rect x="5" y="5" width="30" height="30" rx="7" fill="currentColor"/><path stroke="white" d="M11 13l6 8 6-8m-6 8v6m7-14h5m-3 0v14"/></svg>颜涛<span> / YAN TAO</span></a><nav><a href="#home">首页</a><a href="#projects">硬件项目</a><a href="#awards">竞赛获奖</a><a href="#about">关于我</a></nav><a class=btn href="#contact"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20v14H2z M2 6l10 8 10-8"/></svg> 联系我</a></div></header>
+<div class=hero id=home><div><div><div class=status>正在寻找硬件开发实习</div><h1>颜涛 <small>Yan Tao</small><br><span class=blue>嵌入式硬件设计</span></h1><p class=intro>上海大学信息与通信工程硕士在读。做过电机驱动电路和多层 PCB 设计，曾获全国大学生智能汽车竞赛全国一等奖。</p><a href="#projects" class=btn>查看项目 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a><a href="#awards" class="btn outline"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 9a6 6 0 1 0-12 0 6 6 0 1 0 12 0M8 14l-1 8 5-3 5 3-1-8"/></svg> 获奖证书</a></div>
+<div class=viewer><button class=stage aria-label="放大当前板卡"><img id=heroimg></button><div class=controls><button aria-label="上一块" onclick="slide(-1)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><span aria-live=polite id=caption></span><button aria-label="下一块" onclick="slide(1)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button></div></div></div></div>
+<main><section id=projects><h2>硬件项目<small>SELECTED WORK</small></h2><div class=grid></div>
+<div class=detail><h3>机械臂关节驱动 · 步进电机与 FOC</h3><p>采用恒流驱动芯片驱动步进电机，通过磁编码器读取转子位置。我在 MATLAB/Simulink 中搭建了电机模型，并用嵌入式 C 编写坐标变换、SVPWM 和 PID 控制模块。电流、速度与位置三环的联合调试尚未完成。</p></div></section>
+<section id=awards><div class=row><h2>竞赛获奖<small>AWARDS</small></h2><div class=filters></div></div><div class=certs></div></section>
+<section id=about><h2>关于我<small>PROFILE</small></h2><div class=bio><time>2026.01 — 2026.04</time><h3>格物斯坦（上海）机器人有限公司 · 嵌入式硬件工程师助理</h3><p>负责 CI1302 离线语音识别模块的原理图设计、PCB 布局布线、样板焊接和调试，实现麦克风音频采集与离线语音识别。</p></div>
+<div class=bio><h3>教育背景</h3><p>上海大学 · 信息与通信工程硕士在读（2026.09 至今）<br>扬州大学 · 电子信息工程学士（2022.09 — 2026.06）</p></div>
+<div class=bio><h3>设计与调试工具</h3><p>主要使用嘉立创 EDA 完成原理图与多层 PCB 设计，使用可调电源、万用表、信号发生器和示波器进行板级调试。</p></div></section></main>
+<footer id=contact><div><strong>颜涛　/　硬件开发实习</strong><a href="mailto:19851755836@163.com"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20v14H2z M2 6l10 8 10-8"/></svg>　19851755836@163.com</a><a href="#home">返回顶部 ↑</a></div></footer>
+<dialog aria-labelledby=dt><div class=row><strong id=dt></strong><button onclick="step(-1)" aria-label="上一张"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><button onclick="zoom()" aria-label="切换缩放"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 10A7 7 0 1 0 3 10a7 7 0 0 0 14 0M15 15l6 6M7 10h6m-3-3v6"/></svg></button><button onclick="step(1)" aria-label="下一张"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button><button onclick="dlg.close()" aria-label="关闭"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19L19 5"/></svg></button></div><div class=canvas><img id=large></div><p id=note></p></dialog>
+<script>
+const boards=[
+['六层无刷电机驱动板','06 LAYERS · BLDC','参考开源方案，完成器件选型、原理图与六层 PCB 布局布线，涵盖三相全桥、栅极驱动、电流采样与编码器接口。','上方是母线电容与六颗功率 MOSFET，右侧为 A/B/C 三相输出。下方布置控制器、显示屏与按键，沿板边引出 CAN、SPI 和霍尔接口。'],
+['智能越野车主控板','02 LAYERS · TC264','围绕英飞凌 TC264 设计主控板，负责电源管理、传感器和执行器接口设计，参与整车硬件集成。','摄像头、IMU、显示屏与串口集中在板卡上侧，右侧为调试按键，下方连接无刷驱动与定位模块。整车项目获第二十届全国大学生智能汽车竞赛全国总决赛一等奖。'],
+['四层三相电机驱动板','04 LAYERS · MOTOR','围绕三相功率输出布置开关器件与滤波电容，为控制模块预留双排插接区域，引出调速和方向控制接口。','左侧为 A/B/C 三相接线端子与功率器件区，右侧为控制模块插接区。板边可见霍尔信号、PWM、方向控制和运行状态指示等接口及标识。']]
+const cert=[
+['全国一等奖','第二十届全国大学生智能汽车竞赛','2025 · 全国总决赛 · 极速越野（本科）组'],
+['全国二等奖','第八届全国大学生嵌入式芯片与系统设计竞赛','2025 · 芯片应用赛道 · 基于 STM32G431 的智能乒乓球发球机'],
+['全国二等奖','第十六届蓝桥杯大赛','2025 · 全国总决赛 · EDA 设计与开发大学组'],
+['全国三等奖','第十八届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛','2025 · 电子类 · 先进成图技术赛道'],
+['华东赛区分赛区一等奖','第二十届全国大学生智能汽车竞赛','2025 · 极速越野（本科）组'],
+['江苏赛区一等奖','第十六届蓝桥杯大赛','2025 · EDA 设计与开发大学组'],
+['江苏省二等奖','全国大学生电子设计竞赛','2025 · 江苏赛区'],
+['江苏省二等奖','江苏省大学生电子设计竞赛','2024 · 江苏省']]
+const $=s=>document.querySelector(s),dlg=$('dialog'),box=$('.canvas'),src=["images/img1.png", "images/img2.png", "images/img3.png", "images/img1.jpeg", "images/img2.jpeg", "images/img3.jpeg", "images/img4.jpeg", "images/img5.jpeg", "images/img6.jpeg", "images/img7.jpeg", "images/img8.jpeg"]
+let pos=0,idx=0,list=[0,1,2],shown=[]
+function slide(n){pos=(pos+n+3)%3;$('#heroimg').src=src[pos];$('#heroimg').alt=boards[pos][0];$('#caption').innerHTML='<b class=num>0'+(pos+1)+' / 03</b>'+boards[pos][0]}
+slide(0);$('.stage').onclick=()=>show(pos)
+$('.grid').innerHTML=boards.map(([t,k,p],i)=>'<article class=card><button class=shot onclick="show('+i+')"><img src="'+src[i]+'" alt="'+t+'"><span class=expand><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 10A7 7 0 1 0 3 10a7 7 0 0 0 14 0M15 15l6 6M7 10h6m-3-3v6"/></svg></span></button><div class=copy><span class=mono>'+k+'</span><h3>'+t+'</h3><p>'+p+'</p></div>'+(i===1?'<a class=watch href="#race">▶　比赛视频与主板实拍</a>':'')+'<button class=more onclick="show('+i+')">查看设计细节　↗</button></article>').join('')
+const clips=["videos/car1.mp4", "videos/car2.mp4", "videos/car3.mp4"]
+$('.grid').insertAdjacentHTML('beforeend',`<div class="race" id="race"><div class="row"><h3>智能越野车 · 比赛现场</h3><div class="switch">${clips.map((_,i)=>'<button onclick="pick('+i+')">视频 0'+(i+1)+'</button>').join('')}</div></div><div class="cinema"><video controls playsinline preload="none"></video><button class="start" onclick="pick(0)"><img loading="lazy" alt="" src="images/cover.jpg"><span>▶　播放比赛视频 01</span></button></div><button class="real" onclick="show(11)"><img loading="lazy" alt="智能越野车两层主控板实拍" src="images/img9.jpeg"><span>主板实拍　<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 10A7 7 0 1 0 3 10a7 7 0 0 0 14 0M15 15l6 6M7 10h6m-3-3v6"/></svg></span></button></div>`)
+const player=$('#race video')
+const startBtn=$('.start')
+let current=-1
+function pick(i){
+ startBtn.hidden=true
+ document.querySelectorAll('.switch button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+ if(current!==i||player.error){
+  current=i
+  player.src=clips[i]
+  player.setAttribute('aria-label','极速越野比赛视频 '+(i+1))
+ }
+ player.play().catch(e=>{if(e.name!=='AbortError' && current===i && player.error) retry()})
+}
+function retry(){
+ startBtn.hidden=false
+ $('.start span').textContent='视频加载失败，点击重试'
+ startBtn.onclick=()=>pick(current)
+}
+player.onerror=retry
+function filter(n){shown=cert.map((_,i)=>i+3).filter(i=>!n||(n==1?i<7:i>=7));$('.filters').innerHTML=['全部 8','国家级 4','省级与赛区 4'].map((t,i)=>'<button aria-pressed="'+(i==n)+'" onclick="filter('+i+')">'+t+'</button>').join('');$('.certs').innerHTML=shown.map(i=>{let [r,t,k]=cert[i-3];return '<button class=award onclick="show('+i+')"><img loading=lazy alt="" src="'+src[i]+'"><span><strong>'+r+'</strong>'+t+'<small>'+k+'</small></span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 10A7 7 0 1 0 3 10a7 7 0 0 0 14 0M15 15l6 6M7 10h6m-3-3v6"/></svg></button>'}).join('')}
+filter(0)
+function show(i){idx=i;player.pause();list=i===11?[1,11]:i<3?[0,1,11,2]:shown;box.classList.remove('zoom');$('#large').src=i===11?$('.real img').src:src[i];$('#large').alt=$('#dt').textContent=i===11?'智能越野车主控板 · 两层 PCB 实拍':i<3?boards[i][0]+' · PCB 正面渲染图':cert[i-3][0]+' · '+cert[i-3][1];$('#note').textContent=i===11?'主控板焊接前的实物照片。':i<3?boards[i][3]:cert[i-3][2];if(!dlg.open)dlg.showModal();document.body.classList.add('lock');box.scrollTo(0,0)}
+function step(d){show(list[(list.indexOf(idx)+d+list.length)%list.length])}
+function zoom(e){let r=$('#large').getBoundingClientRect(),x=e?(e.clientX-r.left)/r.width:.5,y=e?(e.clientY-r.top)/r.height:.5;box.classList.toggle('zoom');box.scrollTo(x*box.scrollWidth-box.clientWidth/2,y*box.scrollHeight-box.clientHeight/2)}
+$('#large').onclick=zoom;dlg.onclose=()=>document.body.classList.remove('lock');dlg.onclick=e=>{if(e.target===dlg)dlg.close()};dlg.onkeydown=e=>{if(e.key=='ArrowRight')step(1);if(e.key=='ArrowLeft')step(-1)}
+let links=[...document.querySelectorAll('nav a')];function mark(){let a=links.filter(l=>$(l.hash).getBoundingClientRect().top<120).pop();if(innerHeight+scrollY>=document.body.scrollHeight-3)a=links.at(-1);links.forEach(l=>l.classList.toggle('active',l==a))}onscroll=mark;mark()
+</script></html>
+
